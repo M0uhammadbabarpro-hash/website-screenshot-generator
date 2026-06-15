@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Screenshot Generator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="logo">
+            <i class="fas fa-globe"></i>
+        </div>
+
+        <h1>Website Screenshot Generator</h1>
+
+        <p>Generate beautiful website preview cards instantly</p>
+
+    </div>
+
+    <div class="tool-card">
+
+        <label for="urlInput">
+            Website URL
+        </label>
+
+        <input
+            type="text"
+            id="urlInput"
+            placeholder="https://example.com"
+        >
+
+        <div class="buttons">
+
+            <button id="generateBtn">
+                <i class="fas fa-camera"></i>
+                Generate Preview
+            </button>
+
+            <button id="copyBtn">
+                <i class="fas fa-copy"></i>
+                Copy URL
+            </button>
+
+            <button id="clearBtn">
+                <i class="fas fa-trash"></i>
+                Clear
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="preview-wrapper">
+
+        <div class="browser">
+
+            <div class="browser-top">
+
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+
+                <div id="browserUrl">
+                    https://example.com
+                </div>
+
+            </div>
+
+            <div class="preview-area">
+
+                <div class="website-card">
+
+                    <i class="fas fa-globe"></i>
+
+                    <h2 id="siteTitle">
+                        Example Website
+                    </h2>
+
+                    <p id="siteDescription">
+                        Website Preview Generated Successfully
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Website Screenshot Generator
+    </footer>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
